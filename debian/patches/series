@@ -21,3 +21,4 @@ uniontech-add-handle-mount-log.patch
 uniontech-fix-use-after-free.patch
 provide-clearer-user-prompts-when-requesting-authorization.patch
 update-Chinese-translation.patch
+CVE-2026-19567.patch
