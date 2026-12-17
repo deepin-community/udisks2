@@ -1,3 +1,11 @@
+udisks2 (2.10.1-12.1+deb13u2deepin4) unstable; urgency=medium
+
+  * fix(cve): CVE-2026-19567 (medium) - udisksstate: Also compare
+    backing file when looking up loop devices   Upstream:
+    https://github.com/storaged-project/udisks/commit/13ceef2105b0
+
+ -- deepin-ci-robot <packages@deepin.org>  Thu, 17 Dec 2026 22:58:21 +0800
+
 udisks2 (2.10.1-12.1+deb13u2deepin3) unstable; urgency=medium
 
   * fix: use deepin_rwdx_usaudit_t instead of deepin_rwd_usaudit_t as the
