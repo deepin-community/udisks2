@@ -1,10 +1,19 @@
 udisks2 (2.10.1-12.1+deb13u2deepin4) unstable; urgency=medium
 
-  * fix(cve): CVE-2026-19567 (medium) - udisksstate: Also compare
-    backing file when looking up loop devices   Upstream:
-    https://github.com/storaged-project/udisks/commit/13ceef2105b0
+  * fix(cve): CVE-2026-19567 (medium) - Backport both upstream fixes:
+    udiskslinuxloop: Fix TOCTOU race in loop device operations
+    (cdf03953a277f24471c8b856aff265851046642f) and udisksstate: Also
+    compare backing file when looking up loop devices
+    (13ceef2105b076edeca12abc4bedbbcd199cea34). The loop device is now
+    opened and pinned by file descriptor with equivalent ioctls because
+    the libblockdev 3.3 available here lacks the bd_loop_*_from_fd()
+    helpers from 3.6.
+    Upstream:
+    https://github.com/storaged-project/udisks/commit/cdf03953a277f24471c8b856aff265851046642f
+    Upstream:
+    https://github.com/storaged-project/udisks/commit/13ceef2105b076edeca12abc4bedbbcd199cea34
 
- -- deepin-ci-robot <packages@deepin.org>  Thu, 17 Dec 2026 22:58:21 +0800
+ -- deepin-ci-robot <packages@deepin.org>  Thu, 24 Dec 2026 21:15:00 +0800
 
 udisks2 (2.10.1-12.1+deb13u2deepin3) unstable; urgency=medium
 
